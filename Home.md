@@ -1,3 +1,3 @@
 # Pixel800 Design Documents
 
-[MVP List](https://github.com/Donaldliu94/Pixel800/wiki/MVP-List)
+* [MVP List](https://github.com/Donaldliu94/Pixel800/wiki/MVP-List)

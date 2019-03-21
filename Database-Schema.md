@@ -20,10 +20,17 @@
 | Column name       |  Data Type        |   Details                          |
 | :----             | :----:            |    :----:                          |
 | id                | integer           |  not null, primary key             |
-| user_id           | integer           |  not null, indexed, foreign_key    |
-| photo_id          | integer           |  not null, indexed, foreign_key    |
+| title             | string            |  not null                          |
+| image_url         | string            |  not null                          |
+| photographer_id   | integer           |  not null, indexed, unique         |
+| description       | text              |                                    |
+| keywords          | string            |                                    |
 | created_at        | datetime          |  not null                          |
 | modified_at       | datetime          |  not null                          |
+
+* index on photographer_id, unique: true
+* photographer_id references users
+
 
 
 ## Follows
@@ -47,12 +54,13 @@
 | Column name       |  Data Type        |   Details                     |
 | :----             | :----:            |    :----:                     |
 | id                | integer           |  not null, primary key        |
-| followee_id       | string            |  not null, indexed, unique    |
-| follower_id       | string            |  not null, indexed, unique    |
+| newsfeed_ids      | array             |  not null, indexed, unique    |
+| photo_id          | integer           |  not null, indexed, unique    |
 | created_at        | datetime          |  not null                     |
 | modified_at       | datetime          |  not null                     |
 
-
+* index on newsfeed_ids, photo_id, unique: true
+* photo_id references photos
 
 
 ## Profile Page 
@@ -60,7 +68,11 @@
 | Column name       |  Data Type        |   Details                     |
 | :----             | :----:            |    :----:                     |
 | id                | integer           |  not null, primary key        |
-| followee_id       | string            |  not null, indexed, unique    |
-| follower_id       | string            |  not null, indexed, unique    |
+| followee_id       | integer           |  not null, indexed, unique    |
+| follower_id       | integer           |  not null, indexed, unique    |
+| photo_id          | integer           |  not null, indexed, unique    |
 | created_at        | datetime          |  not null                     |
 | modified_at       | datetime          |  not null                     |
+
+* index on followee_id, follower_id, unique: true
+* photo_id references photos

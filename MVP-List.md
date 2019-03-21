@@ -1,4 +1,4 @@
-# MVP List
+[MVP List](https://github.com/Donaldliu94/Pixel800/wiki/MVP-List)# MVP List
 
 Pixel800, a 500px clone, is a global photography app where creatives discover and gain meaningful exposure of photos and to share incredible photos from personal lives.
 

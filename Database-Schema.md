@@ -46,33 +46,3 @@
 * index on user_id, photo_id, unique: true
 * user_id references users
 * photo_id references photos
-
-
-
-## Home Feed 
-
-| Column name       |  Data Type        |   Details                     |
-| :----             | :----:            |    :----:                     |
-| id                | integer           |  not null, primary key        |
-| newsfeed_ids      | array             |  not null, indexed, unique    |
-| photo_id          | integer           |  not null, indexed, unique    |
-| created_at        | datetime          |  not null                     |
-| modified_at       | datetime          |  not null                     |
-
-* index on newsfeed_ids, photo_id, unique: true
-* photo_id references photos
-
-
-## Profile Page 
-
-| Column name       |  Data Type        |   Details                     |
-| :----             | :----:            |    :----:                     |
-| id                | integer           |  not null, primary key        |
-| followee_id       | integer           |  not null, indexed, unique    |
-| follower_id       | integer           |  not null, indexed, unique    |
-| photo_id          | integer           |  not null, indexed, unique    |
-| created_at        | datetime          |  not null                     |
-| modified_at       | datetime          |  not null                     |
-
-* index on followee_id, follower_id, unique: true
-* photo_id references photos

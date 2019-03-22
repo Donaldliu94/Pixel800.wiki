@@ -23,7 +23,7 @@
 | title             | string            |  not null                          |
 | image_url         | string            |  not null                          |
 | photographer_id   | integer           |  not null, indexed, unique         |
-| category          |                   |                                    |
+| category          | string            |  not null                          |
 | description       | text              |                                    |
 | keywords          | string            |                                    |
 | created_at        | datetime          |  not null                          |

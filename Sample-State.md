@@ -3,7 +3,7 @@
     users: {
       1: {
         id: 1,
-        userName: "bossman123",
+        userName: "bossman_mifflin_123",
         email: "MichaelScottish123@gmail.com",
         firstName: "Michael",
         lastName: "Scott",
@@ -43,7 +43,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect Username/Password"],
+    login: ["Incorrect Username/Password combination"],
     photoForm: ["Photo title cannot be blank"]
   },
   session: { currentUserId: 01 }

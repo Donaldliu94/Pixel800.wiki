@@ -24,18 +24,14 @@
         title: "Dunder Mifflin photo",
         description: "These are the Office people",
         fileName: "company_photo",
-        location: "my_company",
-        likes: 800
-        tagsId: [1,2,3]
+        location: "my_company"
       },
       2: {
         id: 2,
         title: "My beets farm",
         description: "my beets beats your beets"
         fileName: "beets_picture",
-        location: "my_farm",
-        likes: 100
-        tagsId: [4,5,6]
+        location: "my_farm"
       }
     }
   },
